@@ -24,11 +24,3 @@ export function reports({data,isFaculty,title,day,E,api,A}){if(!isFaculty())retu
  h+=`<div class="list">${sessions.map(s=>{const lesson=data.lessons.find(x=>x.id===s.lesson_id),joined=att.filter(a=>a.session_id===s.id).length,subs=attempts.filter(a=>data.releases.some(r=>r.id===a.release_id&&r.session_id===s.id)).length;
  return `<div class="list-entry"><div><h4>Hour ${lesson?.teaching_hour||'?'} · ${E(lesson?.title||'Lesson')}</h4><p>${day(s.started_at)} · ${s.status}</p></div><div class="buttons"><span class="badge">${joined} joined</span><span class="badge">${subs} answers</span></div></div>`}).join('')||'<div class="card empty">Start a class to see session reports.</div>'}</div>`;return h;
 }
-async function loadStudentRoster(){
- if(!isAdmin())throw Error('Administrator access required');
- studentLoading=true;studentError='';
- try{studentRoster=await api.request('/functions/v1/academy-admin-students',{method:'POST',body:{action:'list',offering_id:data.offeringId,search:studentSearch,status:studentFilter,page:studentRoster.page}});for(const student of studentRoster.students||[])if(selectedStudentIds.has(student.user_id))selectedStudentRows.set(student.user_id,student)}
- catch(err){studentError=err.message;studentRoster={students:[],count:0,page:0,page_size:30};}
- finally{studentLoading=false}
-}
-
