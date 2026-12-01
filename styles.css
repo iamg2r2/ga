@@ -382,3 +382,6 @@ body{background:#f8fafc;color:#102047;-webkit-font-smoothing:antialiased}
 .student-welcome:after{display:none}
 .student-hero-copy{max-width:500px}
 @media(max-width:760px){.student-welcome{background-position:60% center;align-items:flex-start;flex-direction:column}.student-welcome:before{background:linear-gradient(180deg,#e0f5fff8 0%,#e0f5ffed 55%,#e0f5ff54 100%)}.student-hero-note{align-self:flex-end;flex-basis:auto;max-width:100%;transform:none}}
+
+/* Venture Easter egg */
+a[href="./venture.html"]{display:inline-block;position:relative;pointer-events:auto;cursor:pointer;padding:4px 2px;text-decoration:underline;text-underline-offset:3px}a[href="./venture.html"]:hover{color:#ef7a3f!important}a[href="./venture.html"]:focus-visible{outline:2px solid #ef7a3f;outline-offset:3px}
