@@ -1,5 +1,5 @@
 // Live classroom view. Session and activity actions remain in app.js.
-export function classroom({state,data,liveSession,selectedRelease,myAttendance,title,isFaculty,A,E,getActivityForLesson,day,attempt,rowName,topicIsUnlocked,studentActivity}){const live=liveSession(),sessionLesson=live?data.lessons.find(l=>l.id===live.lesson_id):data.lessons.find(l=>l.id===state.sessionLesson)||data.lessons[0];
+export function classroom({state,data,liveSession,selectedRelease,myAttendance,title,isFaculty,A,E,getActivityForLesson,day,rowName,topicIsUnlocked,studentActivity}){const live=liveSession(),sessionLesson=live?data.lessons.find(l=>l.id===live.lesson_id):data.lessons.find(l=>l.id===state.sessionLesson)||data.lessons[0];
  const releases=live?data.releases.filter(r=>r.session_id===live.id):[];const latest=selectedRelease();const activity=data.activities.find(a=>a.id===latest?.activity_id), joined=live&&myAttendance(live.id);
  const attendees=live?data.attendance.filter(a=>a.session_id===live.id):[];
  let p=title('CLASSROOM COMPANION',isFaculty()?'Run today’s class':'Join the conversation','One-hour lessons, teacher-controlled activities and attendance. Presentations remain in PowerPoint, Canva or on the board.');
