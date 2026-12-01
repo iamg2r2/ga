@@ -144,7 +144,7 @@ async function applyStudentBulkAction(action){
 
 
 const workspaceKey='g2r2-academy-workspace-v1';
-const workspacePages=new Set(['courses','dashboard','admin','students','faculty','records','lessons','lab','classroom','practice','requests','revisions','reports','settings']);
+const workspacePages=new Set(['courses','dashboard','admin','students','faculty','records','lessons','manual','lab','classroom','practice','requests','revisions','reports','settings']);
 let pendingWorkspaceScroll=null;
 // Per-tab workspace state: never store credentials, server answers, or account data.
 function storeWorkspace(){
