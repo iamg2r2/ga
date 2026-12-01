@@ -385,3 +385,5 @@ body{background:#f8fafc;color:#102047;-webkit-font-smoothing:antialiased}
 
 /* Venture Easter egg */
 a[href="./venture.html"]{display:inline-block;position:relative;pointer-events:auto;cursor:pointer;padding:4px 2px;text-decoration:underline;text-underline-offset:3px}a[href="./venture.html"]:hover{color:#ef7a3f!important}a[href="./venture.html"]:focus-visible{outline:2px solid #ef7a3f;outline-offset:3px}
+
+.study-mode-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px;padding:14px 16px;background:#fff;border:1px solid #e4ebf2;border-radius:12px}.study-mode-bar strong,.study-mode-bar small{display:block}.study-mode-bar small{color:#64748b;margin-top:3px}.study-mode-tabs{display:flex;gap:8px;flex-wrap:wrap}.study-mode-tabs .btn{white-space:nowrap}
