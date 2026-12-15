@@ -15,7 +15,6 @@
 | Study notes reading interface | `pages/study-notes.js` |
 | Complete Study Manual interface | `pages/study-manual.js` |
 | Lab Record Studio interface | `pages/lab-studio.js` |
-| Live classroom interface | `pages/classroom.js` |
 | Revision, requests, practice and reports | `pages/learning-workflows.js` |
 | Faculty/admin record interfaces | `pages/administration.js` |
 | Navigation, event handlers, UI state and mutations | `app.js` |
@@ -63,7 +62,8 @@ For schema changes, maintain a reviewed SQL migration and retest RLS; do not edi
 - Backend: create or configure the Supabase project, Auth settings, tables, RLS policies, RPCs and any required Edge Functions.
 - In `config.js`, use only the public project URL and **publishable** key. Never commit service-role keys, secrets, admin credentials or student passwords.
 - Run CI: `node --check app.js` and `node --experimental-default-type=module --test tests/*.test.mjs`.
-- Verify login, course chooser, notes, labs, live session, revision, student requests, account management, refresh/deep links and mobile layouts.
+- Verify login, course chooser, notes, labs, revision, student requests, account management, refresh/deep links and mobile layouts.
+- Live Classroom is currently disabled in navigation and direct workspace routes; its implementation is retained but inactive.
 - Review Supabase Security and Performance Advisors after backend changes.
 
 ## 6. Operational maintenance
